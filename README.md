@@ -43,7 +43,7 @@ All transformations were performed reproducibly inside **Power Query** without m
 
 ## 🗂️ Data Model & DAX
 
-![Data Model](assets/datamodel.png)
+![Data Model](assets/Datamodel.png)
 
 - `Dim_Countries[country]` (1) ➔ `Dim_Athletes[countryoforiginname]` (*)
 - `Dim_Athletes[competitorid]` (1) ➔ `Fact_Scores[competitorid]` (*)
