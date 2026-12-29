@@ -7,13 +7,13 @@ An end-to-end Business Intelligence project analyzing athlete demographics, glob
 ## 📊 Dashboard Preview
 
 ### 1. Executive Overview — Global Reach & Athlete Density
-![Executive Overview](assets/page1_overview.png)
+![Executive Overview](assets/page1.png)
 
 ### 2. Workouts & Cuts — Elimination Funnel & Body Profile
-![Workouts and Cuts](assets/page2_workouts.png)
+![Workouts and Cuts](assets/page2.png)
 
 ### 3. Athlete Explorer — Leaderboard & Event-by-Event Breakdown
-![Athlete Explorer](assets/page3_explorer.png)
+![Athlete Explorer](assets/page3.png)
 
 ---
 
